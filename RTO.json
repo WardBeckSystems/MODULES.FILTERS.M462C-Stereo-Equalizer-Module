@@ -10,7 +10,7 @@
  "straps": [],
  "power": [],
  "sources": [
-  "Engineering/RTO-144/M462C/M462C.rto144.json",
+  "WBSps.ca/Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M462C-Stereo-Equalizer-Module/PINOUTS/M462C.rto144.json",
   "Modules/FILTERS/M462C/MANUALS/1985 - M462C - M462C562C - P010 - 4-3.jpg"
  ],
  "pins": [
@@ -80,6 +80,6 @@
   }
  ],
  "built_from": {
-  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/RTO-144/M462C/M462C.rto144.json"
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M462C-Stereo-Equalizer-Module/PINOUTS/M462C.rto144.json"
  }
 }
